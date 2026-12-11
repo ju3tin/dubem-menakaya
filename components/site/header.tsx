@@ -1,0 +1,5 @@
+import { ArrowUpRight } from 'lucide-react'
+
+export function Header() {
+  return <header className="site-header"><a className="brand" href="#top" aria-label="Dubem Menakaya, home"><span>DUBEM</span><span>MENAKAYA<span className="brand-dot">.</span></span></a><nav aria-label="Main navigation" className="desktop-nav"><a href="#top">Home</a><a href="#next-chapter">Your Next Chapter</a><a href="#founders">Founders</a><a href="#organisations">Organisations</a><a href="#speaking">Speaking & Facilitation</a><a href="#about">About Me</a></nav><div className="header-actions"><details className="mobile-menu"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="#top">Home</a><a href="#next-chapter">Your Next Chapter</a><a href="#founders">Founders</a><a href="#organisations">Organisations</a><a href="#speaking">Speaking & Facilitation</a><a href="#about">About Me</a></nav></details><a className="header-cta" href="#contact">Let&apos;s Talk <ArrowUpRight size={15} /></a></div></header>
+}
